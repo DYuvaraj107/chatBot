@@ -1,0 +1,14 @@
+# Ignore the virtual environment
+myenv/
+venv/
+env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Mac system files (optional)
+.DS_Store
+
+# Ignore Streamlit secrets (CRITICAL)
+.streamlit/secrets.toml
